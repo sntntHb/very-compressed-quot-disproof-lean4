@@ -3,6 +3,7 @@
 [![Lean 4](https://img.shields.io/badge/Lean-v4.36.0-blue.svg)](https://lean-lang.org/)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Init--only-brightgreen.svg)](ProblemXVII.lean)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![unsolved-science PR #4988](https://img.shields.io/badge/unsolved--science-PR%20%234988-purple.svg)](https://github.com/Okidoki9903/unsolved-science/pull/4988)
 
 ## Problem Statement
 
